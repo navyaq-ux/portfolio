@@ -36,6 +36,7 @@ button{
     color: black;
     background-color: rgb(102, 195, 198);
     transition:background-color;
+
 }
 button:hover{
     background-color: aqua;
@@ -206,6 +207,8 @@ button {
     border-radius: 8px;
     font-size: 16px;
     cursor: pointer;
+    padding: 10px;
+    margin: 5px;
 
     /* Smooth transition */
     transition: all 0.3s ease;
